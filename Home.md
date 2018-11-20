@@ -7,11 +7,11 @@ Welcome to the javaquestions wiki!
 * What is AOT and JIT
 * What is ngFor and ngForOf
 * Difference between Inner and Outer join
-pass form data in rest call spring
-Design patterns used in Java Script
-Difference between constructor and ngOnInit
-When destroy life cycle method is called in Angular
-How to skip test case creation while creating angular apps
-Difference between Thread Dump and Heap Dump
-How to take Thread / Heap Dump (Command)
-Java Memory Model
+* pass form data in rest call spring
+* Design patterns used in Java Script
+* Difference between constructor and ngOnInit
+* When destroy life cycle method is called in Angular
+* How to skip test case creation while creating angular apps
+* Difference between Thread Dump and Heap Dump
+* How to take Thread / Heap Dump (Command)
+* Java Memory Model
