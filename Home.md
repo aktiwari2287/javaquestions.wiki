@@ -15,3 +15,12 @@ Welcome to the javaquestions wiki!
 * Difference between Thread Dump and Heap Dump
 * How to take Thread / Heap Dump (Command)
 * Java Memory Model
+* What is Event Loop in JavaScript
+* What is clouser in JavaScript
+* ES6 Features
+* Difference between call, Bind, apply in JS
+* Hoisting in JS
+* Event Bubbling in JS
+* Promise vs Observer
+* Shift, unshift, push, pop methods of Arrays in JS
+* Difference between prototype and __proto__ in JS
