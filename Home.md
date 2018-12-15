@@ -17,6 +17,7 @@ Welcome to the javaquestions wiki!
 * Java Memory Model
 * Database Isolation levels
 * 2 Phase commit and Dirty read
+* Horizontal/vertical scalling in DB
 * What is Event Loop in JavaScript
 * What is clouser in JavaScript
 * ES6 Features
