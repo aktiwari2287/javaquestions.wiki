@@ -16,6 +16,7 @@ Welcome to the javaquestions wiki!
 * How to take Thread / Heap Dump (Command)
 * Java Memory Model
 * Database Isolation levels
+* Can we create indexes on every column?
 * 2 Phase commit and Dirty read
 * Horizontal/vertical scalling in DB
 * What is Event Loop in JavaScript
