@@ -15,6 +15,8 @@ Welcome to the javaquestions wiki!
 * Difference between Thread Dump and Heap Dump
 * How to take Thread / Heap Dump (Command)
 * Java Memory Model
+* Database Isolation levels
+* 2 Phase commit
 * What is Event Loop in JavaScript
 * What is clouser in JavaScript
 * ES6 Features
