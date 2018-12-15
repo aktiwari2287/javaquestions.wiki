@@ -16,7 +16,7 @@ Welcome to the javaquestions wiki!
 * How to take Thread / Heap Dump (Command)
 * Java Memory Model
 * Database Isolation levels
-* 2 Phase commit
+* 2 Phase commit and Dirty read
 * What is Event Loop in JavaScript
 * What is clouser in JavaScript
 * ES6 Features
