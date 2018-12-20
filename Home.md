@@ -28,3 +28,5 @@ Welcome to the javaquestions wiki!
 * Promise vs Observer
 * Shift, unshift, push, pop methods of Arrays in JS
 * Difference between prototype and __proto__ in JS
+* https://www.geeksforgeeks.org/maximum-difference-between-two-elements/
+* Count the number of palindroms present in a given String
