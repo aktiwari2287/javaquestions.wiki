@@ -1,5 +1,4 @@
-<p>
-<code>
+<pre><code>
 
 package test;
 
@@ -50,5 +49,4 @@ public class NextGreaterElement {
 
 }
 
-</code>
-</p>
+</code></pre>
