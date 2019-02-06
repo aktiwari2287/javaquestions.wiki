@@ -21,39 +21,6 @@ Output: "536479"
  * 
  */
 public class NextGreaterElement {
-	static void next(String str) {
-		char ch[] = str.toCharArray();
-		int i;
-		for (i = ch.length - 1; i >= 1; i--) {
-			if (ch[ch.length - 1] > ch[i]) {
-				break;
-			}
-		}
-		List<Character> list = new ArrayList<>();
-		for (char c : ch) {
-			list.add(c);
-		}
-		list.remove(ch.length - 1);
-		list.add(i, ch[ch.length - 1]);
-		List<Character> l1=list.subList(i+1, list.size());
-		l1.sort(null);
-		List<Character> l2=list.subList(0, i+1);
-		l2.addAll(l1);
-		System.out.println(l2.stream().map(x->String.valueOf(x)).collect(Collectors.joining()));
-			
-	}
-
-	public static void main(String[] args) {
-		next("76589");
-	}
-
-}
-
-</code></pre>
-
-<pre>
-<code>
-public class NextGreaterElement {
 	static void findIndex(String str) {
 		List<Integer> list=Arrays.stream(str.split("")).map(x->Integer.parseInt(x)).collect(Collectors.toList());
 		int i, j=0;
@@ -67,25 +34,32 @@ public class NextGreaterElement {
 				break;
 			}
 		}
-		list.add(j,list.get(i));
-		list.remove(i+1);
-		List<Integer> l1 = list.subList(j + 1, list.size());
-		l1.sort(null);
-		List<Integer> l2 = list.subList(0, j + 1);
-		l2.addAll(l1);
-		System.out.println(l2.stream().map(x -> String.valueOf(x)).collect(Collectors.joining()));
+		if(i==0 && j==0) {
+			System.out.println("No next element available");
+		}
+		else {
+			list.add(j,list.get(i));
+			list.remove(i+1);
+			List<Integer> l1 = list.subList(j + 1, list.size());
+			l1.sort(null);
+			List<Integer> l2 = list.subList(0, j + 1);
+			l2.addAll(l1);
+			System.out.println(l2.stream().map(x -> String.valueOf(x)).collect(Collectors.joining()));
+		}
 		
 	}
 
 	public static void main(String[] args) {
-		findIndex("6737343443");
-		findIndex("6784"); //6737344334
+		findIndex("7863223652");//7863225236
+		                        //7863225236
+		//findIndex("4321"); //6737344334
 		                   //6737344334  
 		
-		findIndex("9834433344433534534534");//9834433344433534534543
+		//findIndex("9834433344433534534534");//9834433344433534534543
 		                                    //9834433344433534534543
 	}
 
 }
+
 </code>
 </pre>
