@@ -6,3 +6,4 @@
 6)Promise,Callback,Clouser
 7)ES6(let,const,spread,class, template
 8)Best practices
+http://www.tothenew.com/blog/javascript-splice-vs-slice/
