@@ -7,3 +7,7 @@
 7)ES6(let,const,spread,class, template
 8)Best practices
 http://www.tothenew.com/blog/javascript-splice-vs-slice/
+
+Quiz
+2+'2' vs 2-'2'
+Remove duplicates from Array using Set
